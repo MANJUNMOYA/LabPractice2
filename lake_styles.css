@@ -1,0 +1,110 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Li Zhuolun
+   Date:2025/9/17
+   
+   Filename: lake_styles.css
+
+*/
+
+/* Import custom fonts for decorative headings */
+@font-face{
+    font-family:"MyCustomFont";
+    src: url("cac_champagne.woff") format("woff"),
+         url("cac_champagne.ttf") format("truetype");
+         font-weight: normal;
+         font-style: normal;
+}
+
+@font-face{
+    font-family:"MyCustomFont2";
+    src: url("DobkinPlain.woff") format("woff"),
+         url("DobkinPlain.ttf") format("truetype");
+         font-weight: normal;
+         font-style: normal;
+}
+
+/* Apply custom font to primary headings */
+section#leftcol > h1:first-child , section#rightcol nav h2{
+  font-family: "MyCustomFont", sans-serif; /* 调用自定义字体，sans-serif为 fallback */
+}
+
+/* Set base background color for entire page */
+html{
+    background-color:#F5DEB3;
+}
+
+/* Style main left column with dark background */
+body  section#leftcol {
+	background-color: black;
+	color:rgb(255, 255, 255);
+}
+
+/* Style right column with semi-transparent purple background */
+body  section#rightcol {
+	background-color: hsla(280, 100%, 25%,0.8);
+    color:rgb(255, 255, 255);
+}
+
+/* Style footer with brown background and faded text */
+footer {
+	background-color: #654321;
+    color:rgba(255, 255, 255,0.5);
+}
+
+/* Style main navigation bar with light purple background */
+header > nav {
+	background-color: hsl(280, 60%, 80%);
+    color:rgb(255, 255, 255);
+}
+
+/* Style first aside in left column with red background */
+section#leftcol aside:first-of-type {
+    background-color: #F08080;
+    color:rgb(255, 255, 255);
+    z-index:1;
+}
+
+/* Style eighth aside in left column with gold background */
+section#leftcol aside:nth-child(8) {
+    background-color: rgb(204, 153, 0);
+    color:rgb(255, 255, 255);
+    z-index:1;
+}
+
+/* Remove default bullet points from right column lists */
+section#rightcol ul{
+    list-style-type: none;
+}
+
+/* Style blockquotes  */
+blockquote{
+    color:hsl(340, 60%, 75%);
+}
+
+/* Add quotation marks around blockquotes */
+blockquote::before{
+    content:"\"";
+}
+
+blockquote::after{
+    content:"\"";
+}
+
+/* Style links in right column and header with white color */
+section#rightcol a,header a{
+    color:rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+section#leftcol aside:first-of-type a{
+    color:rgb(255, 192, 203);
+    text-decoration: none;   /* Remove underline from links */
+}
+
